@@ -1,6 +1,6 @@
 # 从 Bybit 到币安：黑客如何攻破交易所
 
-[仓库首页](../../README.zh-CN.md) · [English](../en/research.md) | **简体中文**
+[仓库首页](../../README.zh-CN.md) · [安全架构指南](architecture-guide/README.md) · [English](../en/research.md) | **简体中文**
 
 **调查正文** · [六类攻击路径](attack-paths.md) · [防御矩阵](defense-matrix.md) · [案例目录](case-catalogue.md) · [统计方法](methodology.md)
 
