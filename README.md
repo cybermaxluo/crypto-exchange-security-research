@@ -18,6 +18,10 @@ The research follows six routes to financial harm: signing-material compromise, 
 
 Start with the investigation for the cross-case findings, follow the six attack paths for technical detail, then use the defense matrix to examine your own operations. Use the case catalogue to check individual incidents and the methodology before reusing statistics.
 
+## Security architecture guide
+
+The [Centralized Exchange Security Architecture Guide](docs/zh-CN/architecture-guide/README.md) is a Chinese-language series with an overview and seven articles on architecture design, engineering controls, and security operations.
+
 ## Dataset
 
 | Material | Scope |
