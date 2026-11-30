@@ -2,11 +2,30 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+This project contains two series. The architecture guide covers the design, implementation, and verification of exchange security controls. The ten-year review examines public incidents, where defenses failed, and how those defenses can be tested.
+
+## Reading guide
+
+### Centralized Exchange Security Architecture Guide
+
+A Chinese-language overview and seven articles for exchange security architects and engineers.
+
+| Document | What it provides | Languages |
+| --- | --- | --- |
+| Overview | Overall architecture and how the six topics fit together | [中文](docs/zh-CN/architecture-guide/README.md) |
+| 01 Customer identity and account access | Authentication, account recovery, institutional permissions and revocation | [中文](docs/zh-CN/architecture-guide/01-identity-and-account-access.md) |
+| 02 Asset and market admission | Listing confidentiality and admission controls for deposits, withdrawals and collateral | [中文](docs/zh-CN/architecture-guide/02-asset-and-market-admission.md) |
+| 03 Trading, settlement and credit | Order matching, settlement, collateralized credit and liquidation | [中文](docs/zh-CN/architecture-guide/03-trading-settlement-and-credit.md) |
+| 04 Wallets and custody | Wallet tiers, deposit verification, withdrawal signing and key recovery | [中文](docs/zh-CN/architecture-guide/04-wallet-and-custody.md) |
+| 05 Treasury and payment channels | Bank authorization, independent reconciliation, pending payments and channel failover | [中文](docs/zh-CN/architecture-guide/05-treasury-and-payment-channels.md) |
+| 06 Production infrastructure and data security | Software delivery, production access isolation, audit logs and disaster recovery | [中文](docs/zh-CN/architecture-guide/06-production-infrastructure-and-data.md) |
+| 07 Fraud, compliance and security operations | Fraud detection, compliance holds, payment suspension and scoped recovery | [中文](docs/zh-CN/architecture-guide/07-fraud-compliance-and-security-operations.md) |
+
+### Ten Years of Exchange Attacks and Defenses
+
 An investigation of exchange attacks from 2016 to November 1, 2026: how attackers gain access to funds, why controls fail, and how exchanges can test their defenses.
 
 The research follows six routes to financial harm: signing-material compromise, transaction tampering, account takeover, trading and valuation manipulation, erroneous crediting and double spending, and customer deception. It connects technical failure to wallet operations, accounting, risk controls, engineering, and security responsibilities.
-
-## Read the research
 
 | Document | What it provides | Languages |
 | --- | --- | --- |
@@ -17,10 +36,6 @@ The research follows six routes to financial harm: signing-material compromise, 
 | Methodology and data | Sample boundaries, monetary estimates, response metrics, data schema, and reproducibility | [English](docs/en/methodology.md) · [中文](docs/zh-CN/methodology.md) |
 
 Start with the investigation for the cross-case findings, follow the six attack paths for technical detail, then use the defense matrix to examine your own operations. Use the case catalogue to check individual incidents and the methodology before reusing statistics.
-
-## Security architecture guide
-
-The [Centralized Exchange Security Architecture Guide](docs/zh-CN/architecture-guide/README.md) is a Chinese-language series with an overview and seven articles on architecture design, engineering controls, and security operations.
 
 ## Dataset
 
@@ -53,6 +68,8 @@ python3 scripts/render_figures.py
 Chinese illustrations retain the source article's figures. Both language editions use repository-relative links and locally stored images. No account credentials, internal-system records, drafting logs, or publishing state are included.
 
 ## Authors and corrections
+
+Max Luo wrote the architecture guide. The ten-year incident review was written by the following authors.
 
 - **Max Luo** — AI Security and Automation Lead, Crypto Exchange; [cybermaxluo](https://github.com/cybermaxluo).
 - **Morgan Chen** — AI SOC Platform Lead, Crypto Exchange; [Extrader-home](https://github.com/Extrader-home).

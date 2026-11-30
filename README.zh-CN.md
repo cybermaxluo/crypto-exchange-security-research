@@ -2,11 +2,30 @@
 
 [English](README.md) | **简体中文**
 
+本项目收录两套内容。安全架构指南沿交易所业务链路讲设计、实现和验收。十年攻防复盘从公开事件追溯防线如何失效，以及怎样验证防御。
+
+## 阅读入口
+
+### 中心化交易所安全架构指南
+
+面向交易所安全架构师和工程团队，包含一篇总导读和七篇专题。
+
+| 文档 | 内容 | 语言 |
+| --- | --- | --- |
+| 总导读 | 总体架构与六个主题的关系 | [中文](docs/zh-CN/architecture-guide/README.md) |
+| 01 客户身份与账户访问 | 账户认证、找回、机构授权与撤权 | [中文](docs/zh-CN/architecture-guide/01-identity-and-account-access.md) |
+| 02 资产与市场准入 | 上币保密、充提与抵押用途的准入控制 | [中文](docs/zh-CN/architecture-guide/02-asset-and-market-admission.md) |
+| 03 交易、结算与授信 | 委托撮合、成交结算、抵押授信与清算 | [中文](docs/zh-CN/architecture-guide/03-trading-settlement-and-credit.md) |
+| 04 钱包与托管 | 冷热分层、充值核验、提款签名与密钥恢复 | [中文](docs/zh-CN/architecture-guide/04-wallet-and-custody.md) |
+| 05 财资与支付渠道 | 银行侧授权、独立对账、未决付款与渠道切换 | [中文](docs/zh-CN/architecture-guide/05-treasury-and-payment-channels.md) |
+| 06 生产基础设施与数据安全 | 软件交付、生产权限隔离、日志与灾备恢复 | [中文](docs/zh-CN/architecture-guide/06-production-infrastructure-and-data.md) |
+| 07 反欺诈、合规与安全运营 | 异常识别、合规限制、止付和分范围恢复 | [中文](docs/zh-CN/architecture-guide/07-fraud-compliance-and-security-operations.md) |
+
+### 交易所十年攻防复盘
+
 复盘2016年至2026年11月1日的交易所安全事件，追踪攻击者如何接近资金、防御在哪一环失效，以及交易所如何验证自己的防御能力。
 
 研究围绕六条资金攻击路径展开：签名材料泄露、交易内容篡改、账户接管、交易与估值操纵、错误入账与双花，以及客户受骗操作。技术分析同时覆盖钱包、账务、业务风控、研发和安全团队的职责。
-
-## 阅读入口
 
 | 文档 | 内容 | 语言 |
 | --- | --- | --- |
@@ -17,10 +36,6 @@
 | 统计方法与数据说明 | 样本范围、金额口径、响应指标、数据字段和复算方式 | [English](docs/en/methodology.md) · [中文](docs/zh-CN/methodology.md) |
 
 建议先读调查正文，再沿六类攻击路径核对技术细节，最后用防御矩阵检查自身业务。逐案依据见案例目录；复用统计数字前，先读统计方法。
-
-## 中心化交易所安全架构指南
-
-[阅读总导读和七篇专题](docs/zh-CN/architecture-guide/README.md)。系列从客户账户、市场准入、交易结算、资产托管和支付讲到生产基础设施与安全运营，覆盖架构设计、工程控制和运营验收。
 
 ## 研究数据
 
@@ -53,6 +68,8 @@ python3 scripts/render_figures.py
 中文配图保留原文图表。两种语言均使用仓库相对链接和本地图片，不包含账号凭据、内部系统记录、写作过程文件或发布状态。
 
 ## 作者与勘误
+
+安全架构指南由 Max Luo 撰写。十年攻防复盘由以下作者共同完成。
 
 - **Max Luo** — 加密交易所AI安全与自动化负责人；[cybermaxluo](https://github.com/cybermaxluo)。
 - **Morgan Chen** — 加密交易所AI SOC平台负责人；[Extrader-home](https://github.com/Extrader-home)。
