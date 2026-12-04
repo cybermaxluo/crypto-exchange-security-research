@@ -1,4 +1,5 @@
 # 加密交易所安全研究
+在线阅读：https://xeye.io/research（权威版本，Xeye Labs 发布）
 
 [English](README.md) | **简体中文**
 

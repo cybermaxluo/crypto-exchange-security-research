@@ -1,4 +1,5 @@
 # Crypto Exchange Security Research
+Read online: https://xeye.io/research (canonical version, by Xeye Labs)
 
 **English** | [简体中文](README.zh-CN.md)
 
